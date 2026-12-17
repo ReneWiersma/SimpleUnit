@@ -1,0 +1,4 @@
+<Solution Format="1.0">
+  <Project Path="src/SimpleUnit.csproj" />
+  <Project Path="tests/SimpleUnitTests.csproj" />
+</Solution>

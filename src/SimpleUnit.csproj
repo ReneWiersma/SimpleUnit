@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="../build.props" />
+
+  <PropertyGroup>
+    <AssemblyName>SimpleUnit</AssemblyName>
+    <RootNamespace>SimpleUnit</RootNamespace>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="../build.props" />
+  <Import Project="../packages.props" />
+
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <AssemblyName>SimpleUnitTests</AssemblyName>
+    <RootNamespace>SimpleUnitTests</RootNamespace>
+    <OutputType>Exe</OutputType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../src/SimpleUnit.csproj" />
+  </ItemGroup>
+
+  <!-- For .NET 10, run tests via executable since dotnet test has platform limitations -->
+  <Target Name="VSTest" DependsOnTargets="Build">
+    <Exec Command="&quot;$(TargetDir)$(TargetFileName)&quot;" />
+  </Target>
+
+</Project>
