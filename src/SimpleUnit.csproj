@@ -4,7 +4,26 @@
 
   <PropertyGroup>
     <AssemblyName>SimpleUnit</AssemblyName>
-    <RootNamespace>SimpleUnit</RootNamespace>
+    <RootNamespace>SoftwareMadeSimple</RootNamespace>
+    
+    <!-- NuGet Package Metadata -->
+    <PackageId>SoftwareMadeSimple.SimpleUnit</PackageId>
+    <Version>1.0.0</Version>
+    <Title>SimpleUnit</Title>
+    <Description>A minimal .NET 10 library providing a common Unit struct for use across multiple projects. The Unit struct serves as a value type with no data, useful when void cannot be used directly.</Description>
+    <Authors>Rene Wiersma</Authors>
+    <PackageProjectUrl>https://github.com/ReneWiersma/SimpleUnit</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/ReneWiersma/SimpleUnit</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>unit;struct;void;functional</PackageTags>
+    <PackageReleaseNotes>Initial release - SimpleUnit 1.0.0</PackageReleaseNotes>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
 
 </Project>
